@@ -1,0 +1,1 @@
+# blad_S-k_poczatek.jpg
